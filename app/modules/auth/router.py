@@ -1,0 +1,1 @@
+docker compose exec postgres psql -U rag_user -d rag_db
